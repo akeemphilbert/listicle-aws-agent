@@ -1,0 +1,3 @@
+[submodule "ui/listicle-extension"]
+	path = ui/listicle-extension
+	url = https://github.com/akeemphilbert/listicle-extension

@@ -10,9 +10,8 @@
       "cwd": "${workspaceFolder}/ui/listicle-extension",
       "console": "integratedTerminal",
       "env": {
-        "NODE_ENV": "development"
+        "NODE_ENV": "production"
       },
-      "preLaunchTask": "npm: install",
       "presentation": {
         "group": "extension",
         "order": 1
@@ -29,7 +28,6 @@
       "env": {
         "NODE_ENV": "development"
       },
-      "preLaunchTask": "npm: install",
       "presentation": {
         "group": "extension",
         "order": 2
@@ -46,7 +44,6 @@
       "env": {
         "NODE_ENV": "production"
       },
-      "preLaunchTask": "npm: install",
       "presentation": {
         "group": "extension",
         "order": 3
@@ -54,3 +51,4 @@
     }
   ]
 }
+

@@ -2,26 +2,7 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "npm: install",
-      "type": "shell",
-      "command": "npm",
-      "args": ["install"],
-      "options": {
-        "cwd": "${workspaceFolder}/ui/listicle-extension"
-      },
-      "group": "build",
-      "presentation": {
-        "echo": true,
-        "reveal": "silent",
-        "focus": false,
-        "panel": "shared",
-        "showReuseMessage": true,
-        "clear": false
-      },
-      "problemMatcher": []
-    },
-    {
-      "label": "npm: dev",
+      "label": "Launch Extension (Chrome) - npm",
       "type": "shell",
       "command": "npm",
       "args": ["run", "dev"],
@@ -42,7 +23,25 @@
       }
     },
     {
-      "label": "npm: build",
+      "label": "Launch Extension (Firefox) - npm",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "dev:firefox"],
+      "options": {
+        "cwd": "${workspaceFolder}/ui/listicle-extension"
+      },
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "new"
+      },
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "Build Extension - npm",
       "type": "shell",
       "command": "npm",
       "args": ["run", "build"],
@@ -60,24 +59,6 @@
         "panel": "shared"
       },
       "problemMatcher": []
-    },
-    {
-      "label": "npm: dev:firefox",
-      "type": "shell",
-      "command": "npm",
-      "args": ["run", "dev:firefox"],
-      "options": {
-        "cwd": "${workspaceFolder}/ui/listicle-extension"
-      },
-      "group": "build",
-      "presentation": {
-        "echo": true,
-        "reveal": "always",
-        "focus": false,
-        "panel": "new"
-      },
-      "problemMatcher": [],
-      "isBackground": true
     }
   ]
 }
