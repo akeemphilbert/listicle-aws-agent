@@ -1,3 +1,6 @@
 [submodule "ui/listicle-extension"]
 	path = ui/listicle-extension
 	url = https://github.com/akeemphilbert/listicle-extension
+[submodule "ui/billing-ext"]
+	path = ui/billing-ext
+	url = https://github.com/akeemphilbert/billing-ext
